@@ -1,15 +1,63 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu primeiro programa</title>
+    <title>Mundo da Programação</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <h1>computaria</h1> 
-<p>minha primeira preliminar</p>
 
-<script src="script.js"></script>
+    <header>
+        <nav>
+            <div class="logo">&lt;Dev/Code&gt;</div>
+            <ul class="nav-links">
+                <li><a href="#tecnologias">Tecnologias</a></li>
+                <li><a href="#interativo">Motivação</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>O Universo do Código</h1>
+        <p>Transformando café em linhas de código e ideias em realidade digital. Explore as bases da programação moderna.</p>
+    </section>
+
+    <main>
+        
+        <section id="tecnologias">
+            <h2 class="section-title">Pilares do Web Dev</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <h3>HTML5</h3>
+                    <p>A estrutura e esqueleto de qualquer página web. Define o conteúdo e o significado dos elementos.</p>
+                </div>
+                <div class="card">
+                    <h3>CSS3</h3>
+                    <p>O estilo, as cores e o layout. Responsável por tornar a experiência visual agradável e adaptável.</p>
+                </div>
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>A alma dinâmica. Permite interatividade, lógica, manipulação de dados e comportamento assíncrono.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divisor">
+
+        <section id="interativo" class="interactive-section">
+            <h2 class="section-title">Precisa de Motivação?</h2>
+            <p>Clique no botão abaixo para gerar uma dose de inspiração diária para seus estudos de programação.</p>
+            <div id="quote-display">"Clique no botão para iniciar."</div>
+            <button class="btn-action" id="btn-quote">Gerar Frase</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Criado com &lt;3 para entusiastas de tecnologia.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
